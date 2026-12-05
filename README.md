@@ -31,7 +31,7 @@ My role: built the platform. [Live site](https://herenhome.com) · code preview 
 
 **Fanosia**
 My own premium lighting brand for Egypt. An Arabic-first online store on a Medusa commerce back end and a Next.js storefront.
-My role: founder; brand and platform. [Live store](https://fanosia.com) · showcase coming.
+My role: founder; brand and platform. [Live store](https://fanosia.com) · [Showcase](https://ibrahimamir22.github.io/fanosia-showcase/)
 
 ## Stack
 
