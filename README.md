@@ -23,7 +23,7 @@ My role: designed the programme and wrote the proposal. Confidential, no public 
 
 **Bayaa: your store, as a conversation**
 My own product. Shoppers chat with an AI seller that recommends from the store's real catalog, then continue to the store's own checkout. A hosted Storefront, a Widget for the merchant's site, and a Shopify app.
-My role: founder; product and engineering. Preview coming.
+My role: founder; product and engineering. [Live demo](https://ibrahimamir22.github.io/bayaa-preview/) (sample store, Arabic and English) · [preview repo](https://github.com/Ibrahimamir22/bayaa-preview).
 
 **Here N Home**
 A hospitality and rentals platform: book a stay, and arrange cleaning, cooking, housekeeping and furnishing from one account, in Arabic and English.
