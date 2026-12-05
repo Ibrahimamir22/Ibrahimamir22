@@ -27,7 +27,7 @@ My role: founder; product and engineering. [Live demo](https://ibrahimamir22.git
 
 **Here N Home**
 A hospitality and rentals platform: book a stay, and arrange cleaning, cooking, housekeeping and furnishing from one account, in Arabic and English.
-My role: built the platform. [Live site](https://herenhome.com) · code preview coming.
+My role: built the platform. [Live site](https://herenhome.com) · [Live demo](https://ibrahimamir22.github.io/here-home-preview/) (sample homes, Arabic and English) · [preview repo](https://github.com/Ibrahimamir22/here-home-preview).
 
 **Fanosia**
 My own premium lighting brand for Egypt. An Arabic-first online store on a Medusa commerce back end and a Next.js storefront.
